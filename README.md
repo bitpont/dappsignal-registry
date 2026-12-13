@@ -7,7 +7,7 @@ The application source code lives in a separate repository. This repository cont
 <!-- BEGIN GENERATED PROJECT MATRIX -->
 ## Listed dApps by chain
 
-**100 dApps · 24 supported chains.** Projects are sorted alphabetically.
+**101 dApps · 24 supported chains.** Projects are sorted alphabetically.
 
 🟢 = at least one contract, program, or account address is registered for this dApp on that chain; click the dot to open its address records. 🔴 = no address is registered for that dApp/chain, including supported-chain listings with empty address mappings.
 
@@ -94,6 +94,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Safe](https://dappsignal.com/projects/safe) | [🟢](projects/safe.json#L19 "1 registered address") | [🟢](projects/safe.json#L28 "1 registered address") | [🟢](projects/safe.json#L37 "1 registered address") | 🔴 | [🟢](projects/safe.json#L76 "1 registered address") | [🟢](projects/safe.json#L126 "1 registered address") |
 | [Sequence](https://dappsignal.com/projects/sequence) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Snapshot](https://dappsignal.com/projects/snapshot) | [🟢](projects/snapshot.json#L18 "1 registered address") | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [SolPortal Wallet](https://dappsignal.com/projects/solportal-wallet) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [SPACE ID](https://dappsignal.com/projects/space-id) | 🔴 | 🔴 | [🟢](projects/space-id.json#L19 "1 registered address") | 🔴 | 🔴 | 🔴 |
 | [Spark](https://dappsignal.com/projects/spark) | [🟢](projects/spark.json#L16 "1 registered address") | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Star Atlas](https://dappsignal.com/projects/star-atlas) | 🔴 | 🔴 | 🔴 | [🟢](projects/star-atlas.json#L19 "2 registered addresses") | 🔴 | 🔴 |
@@ -200,6 +201,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Safe](https://dappsignal.com/projects/safe) | [🟢](projects/safe.json#L176 "1 registered address") | [🟢](projects/safe.json#L46 "1 registered address") | [🟢](projects/safe.json#L186 "1 registered address") | [🟢](projects/safe.json#L86 "1 registered address") | [🟢](projects/safe.json#L166 "1 registered address") | [🟢](projects/safe.json#L146 "1 registered address") |
 | [Sequence](https://dappsignal.com/projects/sequence) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Snapshot](https://dappsignal.com/projects/snapshot) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [SolPortal Wallet](https://dappsignal.com/projects/solportal-wallet) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [SPACE ID](https://dappsignal.com/projects/space-id) | [🟢](projects/space-id.json#L29 "1 registered address") | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Spark](https://dappsignal.com/projects/spark) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Star Atlas](https://dappsignal.com/projects/star-atlas) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -308,6 +310,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Safe](https://dappsignal.com/projects/safe) | [🟢](projects/safe.json#L56 "1 registered address") | [🟢](projects/safe.json#L66 "1 registered address") | [🟢](projects/safe.json#L206 "1 registered address") | [🟢](projects/safe.json#L96 "1 registered address") | [🟢](projects/safe.json#L106 "1 registered address") | [🟢](projects/safe.json#L226 "1 registered address") |
 | [Sequence](https://dappsignal.com/projects/sequence) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Snapshot](https://dappsignal.com/projects/snapshot) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [SolPortal Wallet](https://dappsignal.com/projects/solportal-wallet) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [SPACE ID](https://dappsignal.com/projects/space-id) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Spark](https://dappsignal.com/projects/spark) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Star Atlas](https://dappsignal.com/projects/star-atlas) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -416,6 +419,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Safe](https://dappsignal.com/projects/safe) | [🟢](projects/safe.json#L196 "1 registered address") | [🟢](projects/safe.json#L216 "1 registered address") | 🔴 | [🟢](projects/safe.json#L136 "1 registered address") | [🟢](projects/safe.json#L156 "1 registered address") | [🟢](projects/safe.json#L116 "1 registered address") |
 | [Sequence](https://dappsignal.com/projects/sequence) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Snapshot](https://dappsignal.com/projects/snapshot) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [SolPortal Wallet](https://dappsignal.com/projects/solportal-wallet) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [SPACE ID](https://dappsignal.com/projects/space-id) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Spark](https://dappsignal.com/projects/spark) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Star Atlas](https://dappsignal.com/projects/star-atlas) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
